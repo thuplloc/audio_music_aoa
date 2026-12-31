@@ -51,7 +51,7 @@ localhost:8001/index_mesh.html  (p music graphic demo)
 优化结果并不会在上图显示
 
 ## HappyNewYear 2027 is coming
-![happy new year](images/happyNewYear2007.png)
+![happy new year](images/happyNewYear2027.png)
 User Permissions
 The software downloaded under this project can only be used for demonstration. No secondary development or embedding into applications without project cooperation is allowed. If any commercial loss is caused, the provider of this demonstration program shall not be held responsible.
 
